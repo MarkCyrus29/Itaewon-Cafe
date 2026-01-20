@@ -14,7 +14,7 @@ const locations = [
   },
   {
     name: "Mataas na Lupa, Lipa City",
-    hours: "Open Daily from 6 AM to 1 AM",
+    hours: "Open Daily from 6 AM to 10 PM",
     address:
       "Cera Building, JP Laurel National Highway, Brgy. Mataas na Lupa, Lipa City. (Across De la Salle Lipa Main Entrance Gate)",
     phone: "0945 756 2514",
