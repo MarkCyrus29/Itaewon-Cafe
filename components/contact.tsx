@@ -35,7 +35,7 @@ export function Contact() {
   };
 
   return (
-    <section id="contact" className="py-20 px-6 bg-[#faf9f7]">
+    <section id="contact" className="scroll-mt-8 py-20 px-6 bg-[#faf9f7]">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-16">
           <p className="text-xs tracking-widest uppercase text-[#8b7355] mb-4">

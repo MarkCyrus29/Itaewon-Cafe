@@ -51,7 +51,7 @@ export function Visit() {
   const [selectedLocation, setSelectedLocation] = useState(locations[0]);
 
   return (
-    <section id="visit" className="py-20 px-6 bg-white">
+    <section id="visit" className="scroll-mt-8 py-20 px-6 bg-white">
       <div className="max-w-6xl mx-auto">
         {/* Header */}
         <div className="text-center mb-16">
@@ -95,7 +95,7 @@ export function Visit() {
 
             {/* Location */}
             <div className="flex gap-4">
-              <div className="flex-shrink-0 w-12 h-12 rounded-full bg-[#e8dfd6] flex items-center justify-center">
+              <div className="shrink-0 w-12 h-12 rounded-full bg-[#e8dfd6] flex items-center justify-center">
                 <MapPin className="text-[#8b7355]" size={24} />
               </div>
               <div>
@@ -106,7 +106,7 @@ export function Visit() {
 
             {/* Hours */}
             <div className="flex gap-4">
-              <div className="flex-shrink-0 w-12 h-12 rounded-full bg-[#e8dfd6] flex items-center justify-center">
+              <div className="shrink-0 w-12 h-12 rounded-full bg-[#e8dfd6] flex items-center justify-center">
                 <Clock className="text-[#8b7355]" size={24} />
               </div>
               <div>
@@ -117,7 +117,7 @@ export function Visit() {
 
             {/* Contact */}
             <div className="flex gap-4">
-              <div className="flex-shrink-0 w-12 h-12 rounded-full bg-[#e8dfd6] flex items-center justify-center">
+              <div className="shrink-0 w-12 h-12 rounded-full bg-[#e8dfd6] flex items-center justify-center">
                 <Phone className="text-[#8b7355]" size={24} />
               </div>
               <div>

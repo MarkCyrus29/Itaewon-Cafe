@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export function Gallery() {
   return (
-    <section id="gallery" className="py-20 px-6 bg-[#faf9f7]">
+    <section id="gallery" className="scroll-mt-8 py-20 px-6 bg-[#faf9f7]">
       <div className="max-w-6xl mx-auto">
         {/* Header */}
         <div className="text-center mb-16">
